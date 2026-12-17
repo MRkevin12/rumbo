@@ -1,0 +1,17 @@
+{
+    "name": "Rumbo: inglés para viajar",
+    "short_name": "Rumbo",
+    "description": "Inglés para viajar: oyes, respondes y llenas tu pasaporte de sellos.",
+    "lang": "es",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#11151c",
+    "theme_color": "#11151c",
+    "icons": [
+        { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+        { "src": "iconos/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}
